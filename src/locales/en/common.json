@@ -1,0 +1,154 @@
+{
+  "app": {
+    "title": "Alive",
+    "subtitle": "Living Object Protocol",
+    "description": "A Sui-native protocol where onchain objects evolve, mutate, remember, build relationships, and become autonomous digital lifeforms."
+  },
+  "nav": {
+    "protocol": "Protocol",
+    "launchApp": "Launch App",
+    "world": "World",
+    "relationships": "Relationships",
+    "mutations": "Mutations"
+  },
+  "hero": {
+    "exploreEcosystem": "Explore Ecosystem",
+    "viewObjectWorld": "View Object World"
+  },
+  "pillars": {
+    "evolve": {
+      "title": "Evolve",
+      "text": "Objects grow and age."
+    },
+    "remember": {
+      "title": "Remember",
+      "text": "AI summaries add memory."
+    },
+    "relate": {
+      "title": "Relate",
+      "text": "Connections shape state."
+    },
+    "mutate": {
+      "title": "Mutate",
+      "text": "Events create new traits."
+    }
+  },
+  "ecosystem": {
+    "title": "Ecosystem Overview",
+    "live": "Live",
+    "objects": "Objects",
+    "mutations": "Mutations",
+    "relationships": "Relationships"
+  },
+  "status": {
+    "testnetStatus": "Testnet Status",
+    "operational": "Operational",
+    "network": "Network",
+    "suiTestnet": "Sui Testnet",
+    "package": "Package",
+    "mode": "Mode",
+    "demoWallet": "Demo + Wallet"
+  },
+  "infoPanels": {
+    "protocolThesis": {
+      "title": "Protocol Thesis",
+      "text": "Most blockchain assets are static. Alive turns them into programmable systems with lifecycle, memory, relationships, and verifiable mutation history."
+    },
+    "lifecycleEngine": {
+      "title": "Lifecycle Engine",
+      "text": "A 30-second lifecycle loop updates energy, mood, age, relationships, mutations, AI thoughts, and Sui event sync jobs."
+    },
+    "objectRelationships": {
+      "title": "Object Relationships",
+      "text": "Living Objects can bond, rival, influence, transfer traits, and create emergent lineage through a relationship graph."
+    },
+    "mutationAI": {
+      "title": "Mutation & AI",
+      "text": "AI enriches personality, emotional commentary, and mutation descriptions while ownership and canonical state stay onchain."
+    },
+    "suiInfrastructure": {
+      "title": "Sui Testnet Infrastructure",
+      "text": "Move objects store lifecycle state, mutation records, relationships, lineage, and evolution stages. The frontend can mint LivingObjects on testnet."
+    }
+  },
+  "flow": {
+    "birth": "Birth",
+    "growth": "Growth",
+    "evolution": "Evolution",
+    "mutation": "Mutation",
+    "tick": "Tick",
+    "state": "State",
+    "interact": "Interact",
+    "sync": "Sync"
+  },
+  "suiStack": {
+    "moveModule": "Move Module",
+    "suiTsSdk": "Sui TS SDK",
+    "dAppKit": "dApp Kit"
+  },
+  "dashboard": {
+    "title": "Living Object Protocol",
+    "subtitle": "Onchain objects that age, mutate, remember, and influence each other.",
+    "demoMode": "Sui Testnet demo mode"
+  },
+  "inspector": {
+    "selectedObject": "Selected LivingObject",
+    "energy": "Energy",
+    "reputation": "Reputation",
+    "age": "Age",
+    "mood": "Mood",
+    "stage": "Stage",
+    "suiObjectId": "Sui Object ID"
+  },
+  "grid": {
+    "title": "Living Objects",
+    "subtitle": "Mutable entities with DNA, age, mood, relationships, and lifecycle state."
+  },
+  "feed": {
+    "title": "Realtime Feed"
+  },
+  "mutationFeed": {
+    "title": "Mutation Events"
+  },
+  "protocolPanel": {
+    "title": "Sui-Native Lifecycle Layer",
+    "lifecycleTick": "Lifecycle Tick",
+    "dbSnapshot": "DB Snapshot",
+    "relayerQueue": "Relayer Queue",
+    "suiEvent": "Sui Event",
+    "description": "Onchain state keeps lifecycle, mutation, relationship, lineage, and evolution proofs. Offchain state keeps long AI memory and visual histories."
+  },
+  "world": {
+    "title": "Object World",
+    "subtitle": "Realtime lifecycle pressure, object positions, relationship intensity, and mutation hotspots.",
+    "lifecycleTick": "Lifecycle tick: 30s engine simulation",
+    "activeObjects": "active objects"
+  },
+  "detail": {
+    "lifecycleSnapshot": "Lifecycle Snapshot",
+    "subtitle": "State fields map to the Sui LivingObject structure."
+  },
+  "relationshipGraph": {
+    "title": "Relationship Graph",
+    "subtitle": "Friendly, hostile, bonded, rival, and lineage edges drive emergent lifecycle behavior."
+  },
+  "mutationsPage": {
+    "title": "Mutation Events",
+    "subtitle": "Mutations are lifecycle outputs: interaction pressure becomes trait changes and Sui event writes."
+  },
+  "wallet": {
+    "notConnected": "Not connected",
+    "suiWallet": "Sui Wallet",
+    "readyForTestnet": "Ready for testnet package ID",
+    "waitingSignature": "Waiting for wallet signature",
+    "mintedOnTestnet": "Minted on testnet: {{digest}}",
+    "transactionFailed": "Transaction failed",
+    "mintButton": "Mint selected object",
+    "connectFirst": "Connect a testnet wallet first.",
+    "setPackageId": "Set VITE_ALIVE_PACKAGE_ID after publishing the Move package."
+  },
+  "lang": {
+    "en": "English",
+    "zh": "中文"
+  }
+}

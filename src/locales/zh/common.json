@@ -1,0 +1,154 @@
+{
+  "app": {
+    "title": "Alive",
+    "subtitle": "生命对象协议",
+    "description": "一个 Sui 原生协议，链上对象可以进化、变异、记忆、建立关系，成为自主的数字生命体。"
+  },
+  "nav": {
+    "protocol": "协议",
+    "launchApp": "启动应用",
+    "world": "世界",
+    "relationships": "关系",
+    "mutations": "变异"
+  },
+  "hero": {
+    "exploreEcosystem": "探索生态",
+    "viewObjectWorld": "查看对象世界"
+  },
+  "pillars": {
+    "evolve": {
+      "title": "进化",
+      "text": "对象成长与老化。"
+    },
+    "remember": {
+      "title": "记忆",
+      "text": "AI 摘要添加记忆。"
+    },
+    "relate": {
+      "title": "关联",
+      "text": "连接塑造状态。"
+    },
+    "mutate": {
+      "title": "变异",
+      "text": "事件创造新特性。"
+    }
+  },
+  "ecosystem": {
+    "title": "生态概览",
+    "live": "实时",
+    "objects": "对象",
+    "mutations": "变异",
+    "relationships": "关系"
+  },
+  "status": {
+    "testnetStatus": "测试网状态",
+    "operational": "运行中",
+    "network": "网络",
+    "suiTestnet": "Sui 测试网",
+    "package": "合约包",
+    "mode": "模式",
+    "demoWallet": "演示 + 钱包"
+  },
+  "infoPanels": {
+    "protocolThesis": {
+      "title": "协议理念",
+      "text": "大多数区块链资产是静态的。Alive 将它们转变为具有生命周期、记忆、关系和可验证变异历史的可编程系统。"
+    },
+    "lifecycleEngine": {
+      "title": "生命周期引擎",
+      "text": "30 秒生命周期循环更新能量、情绪、年龄、关系、变异、AI 思想和 Sui 事件同步任务。"
+    },
+    "objectRelationships": {
+      "title": "对象关系",
+      "text": "生命对象可以通过关系图谱建立羁绊、竞争、影响、传递特性，并创造涌现的血统。"
+    },
+    "mutationAI": {
+      "title": "变异与 AI",
+      "text": "AI 丰富个性、情感评论和变异描述，而所有权和权威状态保留在链上。"
+    },
+    "suiInfrastructure": {
+      "title": "Sui 测试网基础设施",
+      "text": "Move 对象存储生命周期状态、变异记录、关系、血统和进化阶段。前端可以在测试网上铸造生命对象。"
+    }
+  },
+  "flow": {
+    "birth": "诞生",
+    "growth": "成长",
+    "evolution": "进化",
+    "mutation": "变异",
+    "tick": "周期",
+    "state": "状态",
+    "interact": "交互",
+    "sync": "同步"
+  },
+  "suiStack": {
+    "moveModule": "Move 模块",
+    "suiTsSdk": "Sui TS SDK",
+    "dAppKit": "dApp Kit"
+  },
+  "dashboard": {
+    "title": "生命对象协议",
+    "subtitle": "链上对象会老化、变异、记忆并相互影响。",
+    "demoMode": "Sui 测试网演示模式"
+  },
+  "inspector": {
+    "selectedObject": "选中的生命对象",
+    "energy": "能量",
+    "reputation": "声望",
+    "age": "年龄",
+    "mood": "情绪",
+    "stage": "阶段",
+    "suiObjectId": "Sui 对象 ID"
+  },
+  "grid": {
+    "title": "生命对象",
+    "subtitle": "具有 DNA、年龄、情绪、关系和生命周期状态的可变实体。"
+  },
+  "feed": {
+    "title": "实时动态"
+  },
+  "mutationFeed": {
+    "title": "变异事件"
+  },
+  "protocolPanel": {
+    "title": "Sui 原生生命周期层",
+    "lifecycleTick": "生命周期周期",
+    "dbSnapshot": "数据库快照",
+    "relayerQueue": "中继队列",
+    "suiEvent": "Sui 事件",
+    "description": "链上状态保存生命周期、变异、关系、血统和进化证明。链下状态保存长期 AI 记忆和视觉历史。"
+  },
+  "world": {
+    "title": "对象世界",
+    "subtitle": "实时生命周期压力、对象位置、关系强度和变异热点。",
+    "lifecycleTick": "生命周期周期：30 秒引擎模拟",
+    "activeObjects": "个活跃对象"
+  },
+  "detail": {
+    "lifecycleSnapshot": "生命周期快照",
+    "subtitle": "状态字段映射到 Sui LivingObject 结构。"
+  },
+  "relationshipGraph": {
+    "title": "关系图谱",
+    "subtitle": "友好、敌对、羁绊、竞争和血统边缘驱动涌现的生命周期行为。"
+  },
+  "mutationsPage": {
+    "title": "变异事件",
+    "subtitle": "变异是生命周期输出：交互压力转化为特性变化和 Sui 事件写入。"
+  },
+  "wallet": {
+    "notConnected": "未连接",
+    "suiWallet": "Sui 钱包",
+    "readyForTestnet": "准备好测试网合约包 ID",
+    "waitingSignature": "等待钱包签名",
+    "mintedOnTestnet": "已在测试网铸造：{{digest}}",
+    "transactionFailed": "交易失败",
+    "mintButton": "铸造选中对象",
+    "connectFirst": "请先连接测试网钱包。",
+    "setPackageId": "发布 Move 合约包后设置 VITE_ALIVE_PACKAGE_ID。"
+  },
+  "lang": {
+    "en": "English",
+    "zh": "中文"
+  }
+}
